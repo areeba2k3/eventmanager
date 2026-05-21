@@ -1,0 +1,6 @@
+{
+  "name": "Event & Reminder Tracker",
+  "description": "An Android application to track important dates, manage recurring events with customizable reminders, synchronize with system calendar, and configure custom alert preferences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
